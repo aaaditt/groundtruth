@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-05T14:47:10Z",
+ "generated_utc": "2026-12-06T14:45:50Z",
  "model_version": "live-1",
  "train_window": [
   "2025-10-01",
@@ -1689,9 +1689,35 @@
      "learn_pred_dow": 5,
      "learn_p_weekend": 0.445,
      "summary": "Looked like a Wednesday (25%) — it was a Thursday. Public holiday: National Day."
+    },
+    {
+     "date": "2026-12-04",
+     "dow": 4,
+     "is_weekend": 0,
+     "calendar": "baseline",
+     "holiday": "",
+     "pred_dow": 0,
+     "p_true_dow": 0.087,
+     "p_weekend": 0.256,
+     "probs": [
+      0.263,
+      0.166,
+      0.213,
+      0.11,
+      0.087,
+      0.106,
+      0.054
+     ],
+     "confusion": 0.913,
+     "anomaly": 2.535,
+     "confusion_flag": false,
+     "anomaly_flag": false,
+     "learn_pred_dow": 4,
+     "learn_p_weekend": 0.189,
+     "summary": "Looked like a Monday (26%) — it was a Friday."
     }
    ],
-   "latest": "2026-12-03",
+   "latest": "2026-12-04",
    "error": null,
    "model": {
     "version": "live-1",
@@ -1706,11 +1732,11 @@
     "anomaly": 3.418
    },
    "track_record": {
-    "normal_days": 62,
-    "weekend_bal_acc": 0.688,
-    "dow_acc": 0.274,
-    "learn_weekend_bal_acc": 0.727,
-    "learn_dow_acc": 0.323
+    "normal_days": 63,
+    "weekend_bal_acc": 0.689,
+    "dow_acc": 0.27,
+    "learn_weekend_bal_acc": 0.728,
+    "learn_dow_acc": 0.333
    }
   },
   {
@@ -3387,9 +3413,35 @@
      "learn_pred_dow": 3,
      "learn_p_weekend": 0.0,
      "summary": "Looked like a Tuesday (33%) — it was a Thursday."
+    },
+    {
+     "date": "2026-12-04",
+     "dow": 4,
+     "is_weekend": 0,
+     "calendar": "baseline",
+     "holiday": "",
+     "pred_dow": 0,
+     "p_true_dow": 0.148,
+     "p_weekend": 0.0,
+     "probs": [
+      0.364,
+      0.19,
+      0.031,
+      0.267,
+      0.148,
+      0.0,
+      0.0
+     ],
+     "confusion": 0.852,
+     "anomaly": 1.012,
+     "confusion_flag": false,
+     "anomaly_flag": false,
+     "learn_pred_dow": 3,
+     "learn_p_weekend": 0.0,
+     "summary": "Looked like a Monday (36%) — it was a Friday."
     }
    ],
-   "latest": "2026-12-03",
+   "latest": "2026-12-04",
    "error": null,
    "model": {
     "version": "live-1",
@@ -3404,11 +3456,11 @@
     "anomaly": 3.255
    },
    "track_record": {
-    "normal_days": 62,
+    "normal_days": 63,
     "weekend_bal_acc": 1.0,
-    "dow_acc": 0.581,
+    "dow_acc": 0.571,
     "learn_weekend_bal_acc": 1.0,
-    "learn_dow_acc": 0.694
+    "learn_dow_acc": 0.683
    }
   },
   {
@@ -5059,9 +5111,35 @@
      "learn_pred_dow": 2,
      "learn_p_weekend": 0.015,
      "summary": "Looked like a Wednesday (26%) — correct."
+    },
+    {
+     "date": "2026-12-03",
+     "dow": 3,
+     "is_weekend": 0,
+     "calendar": "baseline",
+     "holiday": "",
+     "pred_dow": 3,
+     "p_true_dow": 0.345,
+     "p_weekend": 0.035,
+     "probs": [
+      0.16,
+      0.175,
+      0.133,
+      0.345,
+      0.171,
+      0.003,
+      0.013
+     ],
+     "confusion": 0.655,
+     "anomaly": 1.068,
+     "confusion_flag": false,
+     "anomaly_flag": false,
+     "learn_pred_dow": 3,
+     "learn_p_weekend": 0.014,
+     "summary": "Looked like a Thursday (34%) — correct."
     }
    ],
-   "latest": "2026-12-02",
+   "latest": "2026-12-03",
    "error": null,
    "model": {
     "version": "live-1",
@@ -5076,11 +5154,11 @@
     "anomaly": 2.105
    },
    "track_record": {
-    "normal_days": 63,
+    "normal_days": 64,
     "weekend_bal_acc": 0.889,
-    "dow_acc": 0.492,
+    "dow_acc": 0.5,
     "learn_weekend_bal_acc": 0.889,
-    "learn_dow_acc": 0.683
+    "learn_dow_acc": 0.688
    }
   },
   {
@@ -6731,9 +6809,35 @@
      "learn_pred_dow": 3,
      "learn_p_weekend": 0.135,
      "summary": "Looked like a Thursday (28%) — it was a Wednesday."
+    },
+    {
+     "date": "2026-12-03",
+     "dow": 3,
+     "is_weekend": 0,
+     "calendar": "baseline",
+     "holiday": "",
+     "pred_dow": 4,
+     "p_true_dow": 0.141,
+     "p_weekend": 0.474,
+     "probs": [
+      0.045,
+      0.095,
+      0.192,
+      0.141,
+      0.276,
+      0.252,
+      0.0
+     ],
+     "confusion": 0.859,
+     "anomaly": 3.526,
+     "confusion_flag": false,
+     "anomaly_flag": true,
+     "learn_pred_dow": 4,
+     "learn_p_weekend": 0.354,
+     "summary": "Looked like a Friday (28%) — it was a Thursday. Unusual day."
     }
    ],
-   "latest": "2026-12-02",
+   "latest": "2026-12-03",
    "error": null,
    "model": {
     "version": "live-1",
@@ -6748,11 +6852,11 @@
     "anomaly": 2.245
    },
    "track_record": {
-    "normal_days": 60,
+    "normal_days": 61,
     "weekend_bal_acc": 0.988,
-    "dow_acc": 0.683,
+    "dow_acc": 0.672,
     "learn_weekend_bal_acc": 1.0,
-    "learn_dow_acc": 0.717
+    "learn_dow_acc": 0.705
    }
   },
   {
@@ -8429,9 +8533,35 @@
      "learn_pred_dow": 2,
      "learn_p_weekend": 0.01,
      "summary": "Looked like a Tuesday (30%) — it was a Thursday."
+    },
+    {
+     "date": "2026-12-04",
+     "dow": 4,
+     "is_weekend": 0,
+     "calendar": "baseline",
+     "holiday": "",
+     "pred_dow": 4,
+     "p_true_dow": 0.866,
+     "p_weekend": 0.02,
+     "probs": [
+      0.037,
+      0.015,
+      0.053,
+      0.028,
+      0.866,
+      0.0,
+      0.0
+     ],
+     "confusion": 0.134,
+     "anomaly": 1.719,
+     "confusion_flag": false,
+     "anomaly_flag": false,
+     "learn_pred_dow": 4,
+     "learn_p_weekend": 0.015,
+     "summary": "Looked like a Friday (87%) — correct."
     }
    ],
-   "latest": "2026-12-03",
+   "latest": "2026-12-04",
    "error": null,
    "model": {
     "version": "live-1",
@@ -8446,11 +8576,11 @@
     "anomaly": 2.262
    },
    "track_record": {
-    "normal_days": 63,
+    "normal_days": 64,
     "weekend_bal_acc": 1.0,
-    "dow_acc": 0.54,
+    "dow_acc": 0.547,
     "learn_weekend_bal_acc": 1.0,
-    "learn_dow_acc": 0.508
+    "learn_dow_acc": 0.516
    }
   },
   {
@@ -10101,9 +10231,35 @@
      "learn_pred_dow": 3,
      "learn_p_weekend": 0.0,
      "summary": "Looked like a Thursday (55%) — correct."
+    },
+    {
+     "date": "2026-12-04",
+     "dow": 4,
+     "is_weekend": 0,
+     "calendar": "baseline",
+     "holiday": "",
+     "pred_dow": 4,
+     "p_true_dow": 0.379,
+     "p_weekend": 0.0,
+     "probs": [
+      0.091,
+      0.19,
+      0.178,
+      0.161,
+      0.379,
+      0.0,
+      0.0
+     ],
+     "confusion": 0.621,
+     "anomaly": 0.654,
+     "confusion_flag": false,
+     "anomaly_flag": false,
+     "learn_pred_dow": 4,
+     "learn_p_weekend": 0.0,
+     "summary": "Looked like a Friday (38%) — correct."
     }
    ],
-   "latest": "2026-12-03",
+   "latest": "2026-12-04",
    "error": null,
    "model": {
     "version": "live-1",
@@ -10118,11 +10274,11 @@
     "anomaly": 2.129
    },
    "track_record": {
-    "normal_days": 63,
+    "normal_days": 64,
     "weekend_bal_acc": 0.989,
-    "dow_acc": 0.73,
+    "dow_acc": 0.734,
     "learn_weekend_bal_acc": 0.989,
-    "learn_dow_acc": 0.714
+    "learn_dow_acc": 0.719
    }
   },
   {
@@ -11781,27 +11937,53 @@
      "calendar": "baseline",
      "holiday": "",
      "pred_dow": 5,
-     "p_true_dow": 0.121,
-     "p_weekend": 0.678,
+     "p_true_dow": 0.114,
+     "p_weekend": 0.671,
      "probs": [
-      0.174,
-      0.038,
-      0.074,
-      0.121,
-      0.071,
-      0.299,
-      0.223
+      0.177,
+      0.017,
+      0.076,
+      0.114,
+      0.061,
+      0.332,
+      0.222
      ],
-     "confusion": 0.879,
-     "anomaly": 1.419,
+     "confusion": 0.886,
+     "anomaly": 1.596,
      "confusion_flag": false,
      "anomaly_flag": false,
      "learn_pred_dow": 5,
-     "learn_p_weekend": 0.51,
-     "summary": "Looked like a Saturday (30%) — it was a Thursday."
+     "learn_p_weekend": 0.529,
+     "summary": "Looked like a Saturday (33%) — it was a Thursday."
+    },
+    {
+     "date": "2026-12-04",
+     "dow": 4,
+     "is_weekend": 0,
+     "calendar": "baseline",
+     "holiday": "",
+     "pred_dow": 2,
+     "p_true_dow": 0.096,
+     "p_weekend": 0.453,
+     "probs": [
+      0.092,
+      0.108,
+      0.231,
+      0.174,
+      0.096,
+      0.212,
+      0.087
+     ],
+     "confusion": 0.904,
+     "anomaly": 1.792,
+     "confusion_flag": false,
+     "anomaly_flag": true,
+     "learn_pred_dow": 2,
+     "learn_p_weekend": 0.404,
+     "summary": "Looked like a Wednesday (23%) — it was a Friday. Unusual day."
     }
    ],
-   "latest": "2026-12-03",
+   "latest": "2026-12-04",
    "error": null,
    "model": {
     "version": "live-1",
@@ -11816,11 +11998,11 @@
     "anomaly": 1.718
    },
    "track_record": {
-    "normal_days": 61,
-    "weekend_bal_acc": 0.804,
-    "dow_acc": 0.246,
-    "learn_weekend_bal_acc": 0.84,
-    "learn_dow_acc": 0.279
+    "normal_days": 62,
+    "weekend_bal_acc": 0.807,
+    "dow_acc": 0.242,
+    "learn_weekend_bal_acc": 0.841,
+    "learn_dow_acc": 0.274
    }
   },
   {
