@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-28T14:55:47Z",
+ "generated_utc": "2026-12-29T14:03:42Z",
  "model_version": "live-1",
  "train_window": [
   "2025-10-01",
@@ -2287,9 +2287,35 @@
      "learn_pred_dow": 1,
      "learn_p_weekend": 0.307,
      "summary": "Looked like a Wednesday (31%) — it was a Saturday."
+    },
+    {
+     "date": "2026-12-27",
+     "dow": 6,
+     "is_weekend": 1,
+     "calendar": "festive",
+     "holiday": "",
+     "pred_dow": 0,
+     "p_true_dow": 0.056,
+     "p_weekend": 0.446,
+     "probs": [
+      0.272,
+      0.244,
+      0.156,
+      0.113,
+      0.017,
+      0.142,
+      0.056
+     ],
+     "confusion": 0.944,
+     "anomaly": 2.544,
+     "confusion_flag": true,
+     "anomaly_flag": false,
+     "learn_pred_dow": 6,
+     "learn_p_weekend": 0.689,
+     "summary": "Looked like a Monday (27%) — it was a Sunday. Unusual day."
     }
    ],
-   "latest": "2026-12-26",
+   "latest": "2026-12-27",
    "error": null,
    "model": {
     "version": "live-1",
@@ -4583,9 +4609,35 @@
      "learn_pred_dow": 6,
      "learn_p_weekend": 1.0,
      "summary": "Looked like a Sunday (69%) — it was a Saturday."
+    },
+    {
+     "date": "2026-12-27",
+     "dow": 6,
+     "is_weekend": 1,
+     "calendar": "festive",
+     "holiday": "",
+     "pred_dow": 6,
+     "p_true_dow": 0.874,
+     "p_weekend": 1.0,
+     "probs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.126,
+      0.874
+     ],
+     "confusion": 0.126,
+     "anomaly": 1.718,
+     "confusion_flag": false,
+     "anomaly_flag": false,
+     "learn_pred_dow": 6,
+     "learn_p_weekend": 1.0,
+     "summary": "Looked like a Sunday (87%) — correct."
     }
    ],
-   "latest": "2026-12-26",
+   "latest": "2026-12-27",
    "error": null,
    "model": {
     "version": "live-1",
@@ -6853,9 +6905,35 @@
      "learn_pred_dow": 5,
      "learn_p_weekend": 0.985,
      "summary": "Looked like a Sunday (56%) — it was a Friday. Public holiday: Christmas Day. Unusual day."
+    },
+    {
+     "date": "2026-12-26",
+     "dow": 5,
+     "is_weekend": 1,
+     "calendar": "festive",
+     "holiday": "",
+     "pred_dow": 6,
+     "p_true_dow": 0.358,
+     "p_weekend": 0.88,
+     "probs": [
+      0.011,
+      0.01,
+      0.065,
+      0.019,
+      0.035,
+      0.358,
+      0.502
+     ],
+     "confusion": 0.642,
+     "anomaly": 2.057,
+     "confusion_flag": false,
+     "anomaly_flag": false,
+     "learn_pred_dow": 6,
+     "learn_p_weekend": 0.91,
+     "summary": "Looked like a Sunday (50%) — it was a Saturday."
     }
    ],
-   "latest": "2026-12-25",
+   "latest": "2026-12-26",
    "error": null,
    "model": {
     "version": "live-1",
@@ -9097,9 +9175,35 @@
      "learn_pred_dow": 6,
      "learn_p_weekend": 0.993,
      "summary": "Looked like a Sunday (88%) — it was a Friday. Public holiday: Christmas Day. Unusual day."
+    },
+    {
+     "date": "2026-12-26",
+     "dow": 5,
+     "is_weekend": 1,
+     "calendar": "festive",
+     "holiday": "",
+     "pred_dow": 5,
+     "p_true_dow": 0.358,
+     "p_weekend": 0.323,
+     "probs": [
+      0.012,
+      0.041,
+      0.1,
+      0.103,
+      0.34,
+      0.358,
+      0.046
+     ],
+     "confusion": 0.642,
+     "anomaly": 1.41,
+     "confusion_flag": false,
+     "anomaly_flag": false,
+     "learn_pred_dow": 4,
+     "learn_p_weekend": 0.142,
+     "summary": "Looked like a Saturday (36%) — correct."
     }
    ],
-   "latest": "2026-12-25",
+   "latest": "2026-12-26",
    "error": null,
    "model": {
     "version": "live-1",
@@ -11393,9 +11497,35 @@
      "learn_pred_dow": 6,
      "learn_p_weekend": 1.0,
      "summary": "Looked like a Sunday (97%) — it was a Saturday. Public holiday: Saint Stephen's Day. Unusual day."
+    },
+    {
+     "date": "2026-12-27",
+     "dow": 6,
+     "is_weekend": 1,
+     "calendar": "festive",
+     "holiday": "",
+     "pred_dow": 6,
+     "p_true_dow": 0.933,
+     "p_weekend": 1.0,
+     "probs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.067,
+      0.933
+     ],
+     "confusion": 0.067,
+     "anomaly": 1.177,
+     "confusion_flag": false,
+     "anomaly_flag": false,
+     "learn_pred_dow": 6,
+     "learn_p_weekend": 1.0,
+     "summary": "Looked like a Sunday (93%) — correct."
     }
    ],
-   "latest": "2026-12-26",
+   "latest": "2026-12-27",
    "error": null,
    "model": {
     "version": "live-1",
@@ -13663,9 +13793,35 @@
      "learn_pred_dow": 5,
      "learn_p_weekend": 0.977,
      "summary": "Looked like a Saturday (69%) — correct. Public holiday: Boxing Day."
+    },
+    {
+     "date": "2026-12-27",
+     "dow": 6,
+     "is_weekend": 1,
+     "calendar": "festive",
+     "holiday": "",
+     "pred_dow": 6,
+     "p_true_dow": 0.379,
+     "p_weekend": 0.716,
+     "probs": [
+      0.108,
+      0.188,
+      0.057,
+      0.099,
+      0.063,
+      0.106,
+      0.379
+     ],
+     "confusion": 0.621,
+     "anomaly": 1.173,
+     "confusion_flag": false,
+     "anomaly_flag": false,
+     "learn_pred_dow": 6,
+     "learn_p_weekend": 0.824,
+     "summary": "Looked like a Sunday (38%) — correct."
     }
    ],
-   "latest": "2026-12-26",
+   "latest": "2026-12-27",
    "error": null,
    "model": {
     "version": "live-1",
@@ -15889,27 +16045,53 @@
      "calendar": "festive",
      "holiday": "",
      "pred_dow": 6,
-     "p_true_dow": 0.089,
+     "p_true_dow": 0.096,
      "p_weekend": 0.822,
      "probs": [
       0.028,
-      0.121,
+      0.114,
+      0.034,
       0.031,
-      0.031,
-      0.013,
-      0.089,
-      0.688
+      0.017,
+      0.096,
+      0.681
      ],
-     "confusion": 0.911,
-     "anomaly": 2.193,
+     "confusion": 0.904,
+     "anomaly": 2.181,
      "confusion_flag": false,
      "anomaly_flag": true,
      "learn_pred_dow": 6,
-     "learn_p_weekend": 0.768,
-     "summary": "Looked like a Sunday (69%) — it was a Saturday. Unusual day."
+     "learn_p_weekend": 0.742,
+     "summary": "Looked like a Sunday (68%) — it was a Saturday. Unusual day."
+    },
+    {
+     "date": "2026-12-27",
+     "dow": 6,
+     "is_weekend": 1,
+     "calendar": "festive",
+     "holiday": "",
+     "pred_dow": 6,
+     "p_true_dow": 0.47,
+     "p_weekend": 0.604,
+     "probs": [
+      0.028,
+      0.158,
+      0.091,
+      0.019,
+      0.133,
+      0.099,
+      0.47
+     ],
+     "confusion": 0.53,
+     "anomaly": 1.966,
+     "confusion_flag": false,
+     "anomaly_flag": true,
+     "learn_pred_dow": 1,
+     "learn_p_weekend": 0.625,
+     "summary": "Looked like a Sunday (47%) — correct. Unusual day."
     }
    ],
-   "latest": "2026-12-26",
+   "latest": "2026-12-27",
    "error": null,
    "model": {
     "version": "live-1",
