@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-29T14:03:42Z",
+ "generated_utc": "2026-12-30T13:15:38Z",
  "model_version": "live-1",
  "train_window": [
   "2025-10-01",
@@ -2313,9 +2313,35 @@
      "learn_pred_dow": 6,
      "learn_p_weekend": 0.689,
      "summary": "Looked like a Monday (27%) — it was a Sunday. Unusual day."
+    },
+    {
+     "date": "2026-12-28",
+     "dow": 0,
+     "is_weekend": 0,
+     "calendar": "festive",
+     "holiday": "",
+     "pred_dow": 3,
+     "p_true_dow": 0.171,
+     "p_weekend": 0.254,
+     "probs": [
+      0.171,
+      0.153,
+      0.236,
+      0.249,
+      0.02,
+      0.132,
+      0.039
+     ],
+     "confusion": 0.829,
+     "anomaly": 2.354,
+     "confusion_flag": false,
+     "anomaly_flag": false,
+     "learn_pred_dow": 2,
+     "learn_p_weekend": 0.137,
+     "summary": "Looked like a Thursday (25%) — it was a Monday."
     }
    ],
-   "latest": "2026-12-27",
+   "latest": "2026-12-28",
    "error": null,
    "model": {
     "version": "live-1",
@@ -4635,9 +4661,35 @@
      "learn_pred_dow": 6,
      "learn_p_weekend": 1.0,
      "summary": "Looked like a Sunday (87%) — correct."
+    },
+    {
+     "date": "2026-12-28",
+     "dow": 0,
+     "is_weekend": 0,
+     "calendar": "festive",
+     "holiday": "",
+     "pred_dow": 4,
+     "p_true_dow": 0.174,
+     "p_weekend": 0.134,
+     "probs": [
+      0.174,
+      0.131,
+      0.044,
+      0.144,
+      0.421,
+      0.058,
+      0.028
+     ],
+     "confusion": 0.826,
+     "anomaly": 1.32,
+     "confusion_flag": false,
+     "anomaly_flag": false,
+     "learn_pred_dow": 4,
+     "learn_p_weekend": 0.184,
+     "summary": "Looked like a Friday (42%) — it was a Monday."
     }
    ],
-   "latest": "2026-12-27",
+   "latest": "2026-12-28",
    "error": null,
    "model": {
     "version": "live-1",
@@ -6931,9 +6983,35 @@
      "learn_pred_dow": 6,
      "learn_p_weekend": 0.91,
      "summary": "Looked like a Sunday (50%) — it was a Saturday."
+    },
+    {
+     "date": "2026-12-27",
+     "dow": 6,
+     "is_weekend": 1,
+     "calendar": "festive",
+     "holiday": "",
+     "pred_dow": 6,
+     "p_true_dow": 0.597,
+     "p_weekend": 0.995,
+     "probs": [
+      0.013,
+      0.003,
+      0.017,
+      0.004,
+      0.012,
+      0.355,
+      0.597
+     ],
+     "confusion": 0.403,
+     "anomaly": 1.835,
+     "confusion_flag": false,
+     "anomaly_flag": false,
+     "learn_pred_dow": 6,
+     "learn_p_weekend": 0.973,
+     "summary": "Looked like a Sunday (60%) — correct."
     }
    ],
-   "latest": "2026-12-26",
+   "latest": "2026-12-27",
    "error": null,
    "model": {
     "version": "live-1",
@@ -9201,9 +9279,35 @@
      "learn_pred_dow": 4,
      "learn_p_weekend": 0.142,
      "summary": "Looked like a Saturday (36%) — correct."
+    },
+    {
+     "date": "2026-12-27",
+     "dow": 6,
+     "is_weekend": 1,
+     "calendar": "festive",
+     "holiday": "",
+     "pred_dow": 6,
+     "p_true_dow": 0.91,
+     "p_weekend": 0.995,
+     "probs": [
+      0.01,
+      0.0,
+      0.0,
+      0.007,
+      0.01,
+      0.063,
+      0.91
+     ],
+     "confusion": 0.09,
+     "anomaly": 1.225,
+     "confusion_flag": false,
+     "anomaly_flag": false,
+     "learn_pred_dow": 6,
+     "learn_p_weekend": 0.985,
+     "summary": "Looked like a Sunday (91%) — correct."
     }
    ],
-   "latest": "2026-12-26",
+   "latest": "2026-12-27",
    "error": null,
    "model": {
     "version": "live-1",
@@ -11523,9 +11627,35 @@
      "learn_pred_dow": 6,
      "learn_p_weekend": 1.0,
      "summary": "Looked like a Sunday (93%) — correct."
+    },
+    {
+     "date": "2026-12-28",
+     "dow": 0,
+     "is_weekend": 0,
+     "calendar": "festive",
+     "holiday": "",
+     "pred_dow": 6,
+     "p_true_dow": 0.0,
+     "p_weekend": 1.0,
+     "probs": [
+      0.0,
+      0.0,
+      0.005,
+      0.0,
+      0.0,
+      0.087,
+      0.908
+     ],
+     "confusion": 1.0,
+     "anomaly": 4.045,
+     "confusion_flag": true,
+     "anomaly_flag": true,
+     "learn_pred_dow": 6,
+     "learn_p_weekend": 1.0,
+     "summary": "Looked like a Sunday (91%) — it was a Monday. Unusual day."
     }
    ],
-   "latest": "2026-12-27",
+   "latest": "2026-12-28",
    "error": null,
    "model": {
     "version": "live-1",
@@ -13819,9 +13949,35 @@
      "learn_pred_dow": 6,
      "learn_p_weekend": 0.824,
      "summary": "Looked like a Sunday (38%) — correct."
+    },
+    {
+     "date": "2026-12-28",
+     "dow": 0,
+     "is_weekend": 0,
+     "calendar": "festive",
+     "holiday": "",
+     "pred_dow": 6,
+     "p_true_dow": 0.202,
+     "p_weekend": 0.528,
+     "probs": [
+      0.202,
+      0.111,
+      0.122,
+      0.072,
+      0.091,
+      0.167,
+      0.236
+     ],
+     "confusion": 0.798,
+     "anomaly": 1.938,
+     "confusion_flag": false,
+     "anomaly_flag": false,
+     "learn_pred_dow": 5,
+     "learn_p_weekend": 0.506,
+     "summary": "Looked like a Sunday (24%) — it was a Monday."
     }
    ],
-   "latest": "2026-12-27",
+   "latest": "2026-12-28",
    "error": null,
    "model": {
     "version": "live-1",
@@ -16083,15 +16239,41 @@
       0.47
      ],
      "confusion": 0.53,
-     "anomaly": 1.966,
+     "anomaly": 1.965,
      "confusion_flag": false,
      "anomaly_flag": true,
      "learn_pred_dow": 1,
      "learn_p_weekend": 0.625,
      "summary": "Looked like a Sunday (47%) — correct. Unusual day."
+    },
+    {
+     "date": "2026-12-28",
+     "dow": 0,
+     "is_weekend": 0,
+     "calendar": "festive",
+     "holiday": "",
+     "pred_dow": 6,
+     "p_true_dow": 0.042,
+     "p_weekend": 0.745,
+     "probs": [
+      0.042,
+      0.1,
+      0.089,
+      0.102,
+      0.055,
+      0.228,
+      0.384
+     ],
+     "confusion": 0.958,
+     "anomaly": 2.216,
+     "confusion_flag": true,
+     "anomaly_flag": true,
+     "learn_pred_dow": 6,
+     "learn_p_weekend": 0.671,
+     "summary": "Looked like a Sunday (38%) — it was a Monday. Unusual day."
     }
    ],
-   "latest": "2026-12-27",
+   "latest": "2026-12-28",
    "error": null,
    "model": {
     "version": "live-1",
