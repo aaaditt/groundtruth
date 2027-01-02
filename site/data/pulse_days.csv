@@ -90,6 +90,7 @@ II.UOSS.10.BHZ,Sharjah,2026-12-27,6,1,festive,,0,0.056,0.446,0.944,2.544,True,Fa
 II.UOSS.10.BHZ,Sharjah,2026-12-28,0,0,festive,,3,0.171,0.254,0.829,2.354,False,False,2,0.137
 II.UOSS.10.BHZ,Sharjah,2026-12-29,1,0,festive,,0,0.125,0.225,0.875,2.557,False,False,0,0.113
 II.UOSS.10.BHZ,Sharjah,2026-12-30,2,0,festive,,2,0.259,0.293,0.741,2.682,False,False,0,0.236
+II.UOSS.10.BHZ,Sharjah,2026-12-31,3,0,festive,,3,0.218,0.326,0.782,2.71,False,False,0,0.181
 BE.UCC..HHZ,Brussels,2026-10-01,3,0,baseline,,1,0.193,0.0,0.807,2.07,False,False,1,0.0
 BE.UCC..HHZ,Brussels,2026-10-02,4,0,baseline,,2,0.209,0.0,0.791,0.854,False,False,2,0.0
 BE.UCC..HHZ,Brussels,2026-10-03,5,1,baseline,,5,0.951,1.0,0.049,1.249,False,False,5,1.0
@@ -181,6 +182,7 @@ BE.UCC..HHZ,Brussels,2026-12-27,6,1,festive,,6,0.874,1.0,0.126,1.718,False,False
 BE.UCC..HHZ,Brussels,2026-12-28,0,0,festive,,4,0.174,0.134,0.826,1.32,False,False,4,0.184
 BE.UCC..HHZ,Brussels,2026-12-29,1,0,festive,,5,0.068,0.544,0.932,1.741,True,False,5,0.553
 BE.UCC..HHZ,Brussels,2026-12-30,2,0,festive,,2,0.281,0.377,0.719,1.844,False,False,2,0.409
+BE.UCC..HHZ,Brussels,2026-12-31,3,0,festive,,5,0.173,0.682,0.827,1.738,False,False,5,0.589
 CN.MNTQ..HHZ,Montreal,2026-10-01,3,0,baseline,,1,0.076,0.084,0.924,1.944,True,False,1,0.084
 CN.MNTQ..HHZ,Montreal,2026-10-02,4,0,baseline,,4,0.313,0.007,0.687,2.299,False,True,2,0.014
 CN.MNTQ..HHZ,Montreal,2026-10-03,5,1,baseline,,2,0.129,0.249,0.871,2.365,False,True,2,0.252
@@ -271,6 +273,7 @@ CN.MNTQ..HHZ,Montreal,2026-12-26,5,1,festive,,6,0.358,0.88,0.642,2.057,False,Fal
 CN.MNTQ..HHZ,Montreal,2026-12-27,6,1,festive,,6,0.597,0.995,0.403,1.835,False,False,6,0.973
 CN.MNTQ..HHZ,Montreal,2026-12-28,0,0,festive,,5,0.05,0.766,0.95,1.901,True,False,6,0.852
 CN.MNTQ..HHZ,Montreal,2026-12-29,1,0,festive,,5,0.129,0.493,0.871,1.473,False,False,5,0.418
+CN.MNTQ..HHZ,Montreal,2026-12-30,2,0,festive,,3,0.139,0.42,0.861,1.406,False,False,5,0.456
 CI.USC..BHZ,Los Angeles,2026-10-01,3,0,baseline,,3,0.403,0.0,0.597,0.663,False,False,3,0.0
 CI.USC..BHZ,Los Angeles,2026-10-02,4,0,baseline,,4,0.315,0.064,0.685,1.012,False,False,4,0.075
 CI.USC..BHZ,Los Angeles,2026-10-03,5,1,baseline,,5,0.727,0.995,0.273,1.138,False,False,5,1.0
@@ -356,8 +359,8 @@ CI.USC..BHZ,Los Angeles,2026-12-22,1,0,festive,,0,0.062,0.311,0.938,4.359,True,T
 CI.USC..BHZ,Los Angeles,2026-12-23,2,0,festive,,4,0.225,0.03,0.775,1.898,False,False,4,0.0
 CI.USC..BHZ,Los Angeles,2026-12-24,3,0,festive,,4,0.086,0.197,0.914,2.495,True,True,4,0.099
 CI.USC..BHZ,Los Angeles,2026-12-25,4,0,holiday,Christmas Day,6,0.0,0.995,1.0,5.755,True,True,6,0.993
-CI.USC..BHZ,Los Angeles,2026-12-26,5,1,festive,,4,0.108,0.145,0.892,1.723,True,False,4,0.076
-CI.USC..BHZ,Los Angeles,2026-12-27,6,1,festive,,6,0.91,0.995,0.09,1.225,False,False,6,0.985
+CI.USC..BHZ,Los Angeles,2026-12-26,5,1,festive,,4,0.252,0.493,0.748,1.487,False,False,4,0.311
+CI.USC..BHZ,Los Angeles,2026-12-27,6,1,festive,,5,0.08,0.667,0.92,3.117,True,True,5,0.542
 CI.USC..BHZ,Los Angeles,2026-12-28,0,0,festive,,0,0.371,0.08,0.629,1.6,False,False,0,0.044
 CI.USC..BHZ,Los Angeles,2026-12-29,1,0,festive,,5,0.092,0.324,0.908,2.216,True,False,4,0.2
 EI.DSB..HHZ,Dublin,2026-10-01,3,0,baseline,,3,0.243,0.202,0.757,2.243,False,False,3,0.202
@@ -451,6 +454,7 @@ EI.DSB..HHZ,Dublin,2026-12-27,6,1,festive,,6,0.933,1.0,0.067,1.177,False,False,6
 EI.DSB..HHZ,Dublin,2026-12-28,0,0,festive,,6,0.0,1.0,1.0,4.045,True,True,6,1.0
 EI.DSB..HHZ,Dublin,2026-12-29,1,0,festive,,6,0.0,1.0,1.0,3.756,True,True,6,1.0
 EI.DSB..HHZ,Dublin,2026-12-30,2,0,festive,,6,0.005,1.0,0.995,3.812,True,True,6,1.0
+EI.DSB..HHZ,Dublin,2026-12-31,3,0,festive,,6,0.007,0.996,0.993,3.716,True,True,6,1.0
 S1.AUKSC..HHZ,Melbourne,2026-10-02,4,0,baseline,,4,0.378,0.156,0.622,1.7,False,False,4,0.156
 S1.AUKSC..HHZ,Melbourne,2026-10-03,5,1,baseline,,6,0.274,0.686,0.726,3.807,False,True,6,0.732
 S1.AUKSC..HHZ,Melbourne,2026-10-04,6,1,baseline,,6,0.562,0.98,0.438,1.147,False,False,6,0.917
@@ -541,6 +545,7 @@ S1.AUKSC..HHZ,Melbourne,2026-12-27,6,1,festive,,6,0.379,0.716,0.621,1.173,False,
 S1.AUKSC..HHZ,Melbourne,2026-12-28,0,0,festive,,6,0.202,0.528,0.798,1.938,False,False,5,0.506
 S1.AUKSC..HHZ,Melbourne,2026-12-29,1,0,festive,,1,0.263,0.279,0.737,1.935,False,False,1,0.324
 S1.AUKSC..HHZ,Melbourne,2026-12-30,2,0,festive,,5,0.167,0.32,0.834,1.924,False,False,1,0.338
+S1.AUKSC..HHZ,Melbourne,2026-12-31,3,0,festive,,5,0.071,0.501,0.929,2.109,True,False,5,0.448
 C1.MG01..HHZ,Puerto Williams,2026-10-01,3,0,baseline,,4,0.225,0.353,0.775,0.485,False,False,4,0.353
 C1.MG01..HHZ,Puerto Williams,2026-10-02,4,0,baseline,,3,0.259,0.336,0.741,1.217,False,False,3,0.325
 C1.MG01..HHZ,Puerto Williams,2026-10-03,5,1,baseline,,5,0.263,0.546,0.738,0.864,False,False,5,0.654
@@ -629,4 +634,5 @@ C1.MG01..HHZ,Puerto Williams,2026-12-26,5,1,festive,,6,0.096,0.822,0.904,2.181,F
 C1.MG01..HHZ,Puerto Williams,2026-12-27,6,1,festive,,6,0.47,0.604,0.53,1.965,False,True,1,0.625
 C1.MG01..HHZ,Puerto Williams,2026-12-28,0,0,festive,,6,0.035,0.725,0.965,2.208,True,True,6,0.671
 C1.MG01..HHZ,Puerto Williams,2026-12-29,1,0,festive,,6,0.02,0.672,0.98,2.057,True,True,6,0.513
-C1.MG01..HHZ,Puerto Williams,2026-12-30,2,0,festive,,6,0.079,0.69,0.921,2.091,False,True,6,0.683
+C1.MG01..HHZ,Puerto Williams,2026-12-30,2,0,festive,,6,0.079,0.632,0.921,2.065,False,True,6,0.668
+C1.MG01..HHZ,Puerto Williams,2026-12-31,3,0,festive,,6,0.016,0.799,0.984,2.465,True,True,6,0.771
